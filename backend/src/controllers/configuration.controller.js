@@ -36,7 +36,7 @@ export const updateRemark = async (req, res, next) => {
       return res.status(404).json({ message: "Configuration not found" });
     }
 
-    return res.status(200).json({ message: "success" });
+    return res.status(200).json({ message: "success", remark: config.remark });
   } catch (error) {
     next(error);
   }
